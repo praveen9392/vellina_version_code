@@ -1,0 +1,36 @@
+# Environment
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+ENV/
+env/
+
+# Alembic – keep versions but ignore pyc
+alembic/versions/*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution
+dist/
+build/
+*.egg-info/
